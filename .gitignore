@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+
+dist/
+**/dist/
+
+.tmp-e2e-profile/
+**/.tmp-e2e-profile/
+
+coverage/
+**/coverage/
+
+.DS_Store

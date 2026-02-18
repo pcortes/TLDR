@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TLDR</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup" id="app">
+      <header class="header">
+        <p class="kicker">TLDR</p>
+        <h1>Article Breakdown</h1>
+      </header>
+
+      <section id="loading-view" class="view">
+        <div class="spinner" aria-hidden="true"></div>
+        <p id="loading-message">Launching sidebar on this page...</p>
+      </section>
+
+      <section id="error-view" class="view" hidden>
+        <h2 id="error-title"></h2>
+        <p id="error-message"></p>
+        <button id="error-action" type="button" hidden>Retry</button>
+      </section>
+
+      <section id="ready-view" class="view" hidden>
+        <h2>Working in sidebar</h2>
+        <p id="ready-message">Summary request is running in the page sidebar. You can close this popup.</p>
+        <button id="run-again" type="button">Run Again</button>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
