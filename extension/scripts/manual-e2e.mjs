@@ -32,7 +32,7 @@ const summaryPayload = {
 };
 
 const browserContext = await chromium.launchPersistentContext(userDataDir, {
-  channel: 'chrome',
+  channel: 'chromium',
   headless: false,
   args: [`--disable-extensions-except=${extensionPath}`, `--load-extension=${extensionPath}`]
 });
